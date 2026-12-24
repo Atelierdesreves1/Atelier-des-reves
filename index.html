@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>L'Atelier des Rêves — Culture, art & savoir</title>
+<meta name="description" content="Un espace culturel et artistique pour apprendre, découvrir et rêver.">
+<style>
+:root{--paper:#f3eee3;--ink:#302b25;--muted:#766a59;--gold:#927b5d;--line:#d5c8b5;--blue:#314b5a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+header{padding:18px 7vw 12px;border-bottom:1px solid var(--line);text-align:center}
+.kicker,.eyebrow,nav a,footer{font-family:Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;font-size:10px}
+.kicker{color:var(--gold)}h1{font-size:clamp(35px,6vw,64px);font-weight:400;font-style:italic;margin:12px 0 6px;letter-spacing:-.04em}
+.tagline{font:11px Arial,sans-serif;letter-spacing:.22em;color:var(--muted)}
+nav{display:flex;justify-content:center;gap:25px;flex-wrap:wrap;margin:22px 0 4px}
+nav a{color:var(--ink);text-decoration:none;padding:8px 0;border-bottom:1px solid transparent}nav a:hover{border-color:var(--gold)}
+main{max-width:1100px;margin:auto;padding:34px 6vw 70px}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;min-height:420px;gap:36px;align-items:center}
+.hero-copy{padding:25px 0}.eyebrow{color:var(--gold)}h2{font-size:clamp(34px,5vw,58px);font-weight:400;line-height:1.08;margin:18px 0}
+p{color:var(--muted);line-height:1.8;font-size:15px}
+.hero img{width:100%;height:420px;object-fit:cover;filter:saturate(.72);border-radius:2px}
+.btn{display:inline-block;background:var(--ink);color:var(--paper);padding:13px 20px;text-decoration:none;font:11px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;margin-top:15px}
+.rule{border:0;border-top:1px solid var(--line);margin:45px 0}
+.section-head{text-align:center;margin:10px auto 28px;max-width:600px}.section-head h2{font-size:38px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.card{border:1px solid var(--line);padding:12px 12px 20px;background:rgba(255,255,255,.18)}
+.card img{width:100%;height:220px;object-fit:cover;filter:saturate(.7)}
+.card h3{font-size:25px;font-weight:400;margin:17px 8px 5px}.card p{margin:5px 8px 12px;font-size:14px}
+.card a{margin-left:8px;color:var(--blue);font:11px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:4px}
+.quote{background:#e7dece;padding:38px 8%;text-align:center;margin-top:48px}.quote blockquote{font-size:clamp(23px,3vw,34px);font-style:italic;line-height:1.4;margin:0 auto;color:#554633;max-width:760px}
+.quote small{display:block;margin-top:17px;color:var(--gold);font:10px Arial,sans-serif;letter-spacing:.18em}
+footer{text-align:center;color:var(--muted);padding:24px;border-top:1px solid var(--line);line-height:2}
+@media(max-width:700px){header{padding:18px 18px 12px}nav{gap:13px}nav a{font-size:9px}.hero{grid-template-columns:1fr;gap:18px}.hero img{height:270px}.hero-copy{padding:15px 0 0}.grid{grid-template-columns:1fr}.card img{height:230px}main{padding:25px 20px 50px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="kicker">Revue culturelle · Art · Savoir · Voyage</div>
+  <h1>L'Atelier des Rêves</h1>
+  <div class="tagline">Un monde à découvrir, une âme à cultiver</div>
+  <nav>
+    <a href="#accueil">Accueil</a><a href="#culture">Culture</a><a href="#art">Art & créativité</a><a href="#voyages">Voyages</a><a href="#savoir">Carnet de savoir</a>
+  </nav>
+</header>
+<main>
+<section class="hero" id="accueil">
+  <div class="hero-copy">
+    <div class="eyebrow">Édition n° 001 · Le goût de la découverte</div>
+    <h2>La curiosité est une façon de voyager.</h2>
+    <p>Bienvenue dans un univers où l'art rencontre la connaissance, où les villes racontent leur histoire et où chaque page ouvre une nouvelle porte sur le monde.</p>
+    <a class="btn" href="#univers">Explorer l'atelier</a>
+  </div>
+  <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1200&q=85" alt="Mer et horizon">
+</section>
+<hr class="rule">
+<section id="univers">
+  <div class="section-head"><div class="eyebrow">Nos univers</div><h2>Quatre portes, mille découvertes.</h2><p>Prends ton temps. Ici, on apprend avec les yeux, l'esprit et l'imagination.</p></div>
+  <div class="grid">
+    <article class="card" id="culture">
+      <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=900&q=80" alt="Bibliothèque ancienne">
+      <h3>La culture</h3><p>Livres, civilisations, philosophie et idées qui traversent les époques.</p><a href="#savoir">Ouvrir la porte →</a>
+    </article>
+    <article class="card" id="art">
+      <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=900&q=80" alt="Atelier d'art">
+      <h3>Art & créativité</h3><p>Peinture, dessin, mouvements artistiques et inspiration pour créer.</p><a href="#savoir">Ouvrir la porte →</a>
+    </article>
+    <article class="card" id="voyages">
+      <img src="https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?auto=format&fit=crop&w=900&q=80" alt="Architecture et voyage">
+      <h3>Voyages</h3><p>Des ruelles de Tanger aux grandes cités : architecture, paysages et récits.</p><a href="#tanger">Découvrir Tanger →</a>
+    </article>
+    <article class="card" id="savoir">
+      <img src="https://images.unsplash.com/photo-1455390582262-044c6007a7ad?auto=format&fit=crop&w=900&q=80" alt="Carnet et stylo">
+      <h3>Carnet de savoir</h3><p>Sciences, philosophie et petites leçons pour nourrir la curiosité.</p><a href="#citation">Continuer à explorer →</a>
+    </article>
+  </div>
+</section>
+<hr class="rule">
+<section id="tanger" class="hero">
+  <div class="hero-copy"><div class="eyebrow">Escapade · Maroc</div><h2>Tanger, entre deux mers et mille histoires.</h2><p>Ville de lumière, de passages et de rencontres, Tanger inspire les artistes et les voyageurs. Son architecture, ses cafés et son horizon composent un carnet vivant à feuilleter sans fin.</p></div>
+  <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?auto=format&fit=crop&w=1000&q=85" alt="Ville côtière">
+</section>
+<section class="quote" id="citation"><blockquote>« La connaissance s'agrandit lorsqu'on la partage, et le rêve commence lorsqu'on ose regarder autrement. »</blockquote><small>L'ATELIER DES RÊVES</small></section>
+</main>
+<footer> L'ATELIER DES RÊVES · CULTURE & CRÉATIVITÉ<br>© 2026 — Fait pour les esprits curieux</footer>
+</body>
+</html>
